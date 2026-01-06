@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Omkumar | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: #0e0e0e;
+  color: #ffffff;
+}
+
+/* COMMON SECTION STYLES */
+section {
+  min-height: 100vh;
+  padding: 80px 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* DARK OVERLAY */
+section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.65);
+  z-index: 0;
+}
+
+/* CONTENT ABOVE OVERLAY */
+section * {
+  position: relative;
+  z-index: 1;
+}
+
+/* TEXT */
+h1 {
+  font-size: 3rem;
+  font-weight: 600;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+p {
+  color: #dddddd;
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+/* HERO */
+.hero {
+  background-image: url('hero.jpg');
+}
+
+.hero span {
+  color: #7cffc4;
+}
+
+/* ABOUT */
+.about {
+  background-image: url('about.jpg');
+}
+
+/* SKILLS */
+.skills {
+  background-image: url('skills.jpg');
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skills-list span {
+  padding: 10px 20px;
+  border-radius: 30px;
+  border: 1px solid rgba(255,255,255,0.25);
+  background: rgba(255,255,255,0.08);
+  font-size: 0.9rem;
+}
+
+/* CONTACT */
+.contact {
+  background-image: url('connect.jpg');
+}
+
+.links a {
+  margin-right: 20px;
+  text-decoration: none;
+  color: #7cffc4;
+  font-weight: 500;
+}
+
+.links a:hover {
+  opacity: 0.8;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Hi, I'm <span>Omkumar</span></h1>
+  <p>Engineering student & developer focused on clean, efficient, and aesthetic web experiences.</p>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+  <h2>About Me</h2>
+  <p>
+    I’m an Information Technology student passionate about building modern, minimal,
+    and user-friendly web applications. I enjoy learning new technologies and
+    turning ideas into clean digital experiences.
+  </p>
+</section>
+
+<!-- SKILLS -->
+<section class="skills">
+  <h2>Skills</h2>
+  <div class="skills-list">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>Java</span>
+    <span>MySQL</span>
+    <span>Git & GitHub</span>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact">
+  <h2>Connect With Me</h2>
+  <div class="links">
+    <a href="mailto:omkumarmusale@gmail.com">Email</a>
+    <a href="https://github.com/omkumar99" target="_blank">GitHub</a>
+    <a href="https://www.linkedin.com/in/omkumar-musale-104180288?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank">LinkedIn</a>
+  </div>
+</section>
+
+</body>
+</html>

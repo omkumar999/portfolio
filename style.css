@@ -1,0 +1,108 @@
+/* GLOBAL */
+* {
+  margin: 0; padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #FAFAFA;
+  color: #111;
+  line-height: 1.6;
+}
+
+/* NAV */
+nav {
+  position: fixed;
+  width: 100%;
+  padding: 18px 40px;
+  display: flex;
+  gap: 24px;
+  background: #fff;
+  border-bottom: 1px solid #EAEAEA;
+  z-index: 10;
+}
+
+nav a {
+  text-decoration: none;
+  color: #111;
+  font-weight: 500;
+  transition: 0.3s;
+}
+nav a:hover {
+  color: #6B9080;
+}
+
+/* HERO */
+#hero {
+  height: 90vh;
+  text-align: center;
+  padding-top: 140px;
+}
+#hero h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+}
+.name-highlight {
+  color: #6B9080;
+}
+.btn-connect {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 28px;
+  background: #6B9080;
+  color: #fff;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+.btn-connect:hover {
+  opacity: 0.9;
+}
+
+/* SECTION HEADINGS */
+section {
+  padding: 80px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+section h2 {
+  margin-bottom: 18px;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+/* SKILLS */
+.skill-grid {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.skill-grid span {
+  background: #EFEFEF;
+  padding: 8px 15px;
+  border-radius: 20px;
+}
+
+/* PROJECTS */
+.project-card {
+  border: 1px solid #EAEAEA;
+  padding: 16px;
+  margin-top: 14px;
+  border-radius: 8px;
+}
+
+/* CONTACT */
+.contact-icons img {
+  width: 32px;
+  margin-right: 22px;
+  filter: invert(10%);
+}
+.footer-note {
+  margin-top: 14px;
+  font-size: 0.9rem;
+  color: #666;
+  text-align: center;
+}
